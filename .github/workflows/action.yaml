@@ -1,8 +1,9 @@
 name: DPool Test Action
-on: [push]
+on: [push, pull_request]
 jobs:
   Test-And-Build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -13,9 +14,8 @@ jobs:
         run: |
           sudo apt install build-essential
 
-      - name: Create dist
-        run: mkdir dist
-
       - name: Run Tests
         run: make Test
+
+
 

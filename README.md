@@ -3,10 +3,16 @@
 Simple object pool and arena(bump) allocators, for my personal needs
 Single .c file and .h file
 
+# Setup
+```bash
+bear -- make Build
+
+```
+
 # - Usage:
 - Object Pool
 ```c
-#include "d_pool.h"
+#include "dpool.h"
 
 DPool pool;
 
@@ -23,7 +29,7 @@ dpool_free_pool(&pool);
 ```
 - Bump allocator, use 16 byte alignment
 ```c
-#include "d_pool.h"
+#include "dpool.h"
 
 DBump bump;
 dbump_init(&bump, 128 * 3);

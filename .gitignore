@@ -1,5 +1,7 @@
 /*.dSYM
 /.cache
-/dist
+*.o
+*.a
+/build
 compile_commands.json
 
